@@ -1,0 +1,418 @@
+.noto-sans {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.fenetre {
+  width: 80%;
+  margin: 0 auto;
+  z-index: 100;
+}
+
+.fontpix {
+  font-family: "pokemonclassic", sans-serif;
+}
+
+.fontwhite {
+  color: #ffffff;
+}
+
+.back {
+  opacity: 0.7;
+}
+
+.back:hover {
+  color: #9f4073 !important;
+  transition: color 0.5s;
+}
+
+/*ACCUEIL*/
+/*colonnes*/
+.colacc {
+  height: 100vh;
+  opacity: 100%;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.colacc:hover {
+  opacity: 80%;
+  transition: opacity 0.5s;
+}
+
+.contacc {
+  font-family: "pokemonclassic", sans-serif;
+  color: #ffffff;
+  margin: 0 auto;
+  padding: 0;
+  min-width: 97.5vw;
+}
+
+.col1 {
+  background-image: url(../images/accueil/col1.jpg);
+  background-repeat: none;
+  background-size: cover;
+}
+
+.col2 {
+  background-image: url(../images/accueil/col2.jpg);
+  background-repeat: none;
+  background-size: cover;
+}
+
+.col3 {
+  background-image: url(../images/accueil/col3.png);
+  background-repeat: none;
+  background-size: cover;
+}
+
+.h2acc {
+  padding-top: 90%;
+}
+
+p {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 300;
+  line-height: 25px;
+  text-align: justify;
+  font-size: 15px;
+}
+
+.activetop {
+  color: #9f4073 !important;
+}
+
+.btn {
+  width: 80%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #9f4073;
+  color: white;
+  border: 0;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.btn:hover {
+  background-color: #403153;
+  transition: color 0.5s;
+  transition: background-color 0.5s;
+}
+
+/* NAVIGATION PORTAIL */
+.portnav {
+  width: 100%;
+}
+
+.portitem {
+  width: 22vw;
+  height: 60px;
+  background-color: #1c0435;
+  color: white;
+  font-family: pokemonclassic, sans-serif;
+  font-size: 1.2em;
+}
+
+@media (max-width: 40rem) {
+  .portitem {
+    width: 27vw;
+  }
+}
+.portitem:hover {
+  color: #9f4073;
+  transition: color 0.5s;
+}
+
+.menutop {
+  font-family: pokemonclassic, sans-serif;
+  font-size: 1em;
+  padding: 0 7% 0 7%;
+}
+
+.navbar {
+  background-color: #ffffff !important;
+  position: fixed;
+  z-index: 1000;
+  width: 100vw;
+}
+
+.linktop {
+  color: #1c0435;
+  margin-right: 50px;
+}
+
+.linktop:hover {
+  color: #9f4073;
+  transition: color 0.5s;
+}
+
+.toggletop {
+  text-decoration: none;
+  list-style-type: none;
+  color: #1c0435 !important;
+  opacity: 0.5;
+}
+
+.dropit {
+  font-family: "pokemonclassic", sans-serif;
+  font-size: 12px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: #403153;
+  opacity: 0.9;
+}
+
+.dropit:hover {
+  background-color: #1c0435;
+  color: white;
+}
+
+.dropactive {
+  background-color: #9f4073;
+  color: white;
+}
+
+.logo {
+  height: 50px;
+}
+
+.iconesdr {
+  float: right;
+}
+
+.navbar-collapse {
+  flex-basis: 100%;
+  flex-grow: 0;
+  align-items: none;
+}
+
+/* QUI */
+.descr {
+  margin: 0 auto;
+  padding-top: 5%;
+  margin-top: 70px;
+}
+
+.profil {
+  width: 400px;
+  height: 400px;
+}
+
+.desctxt {
+  width: 60%;
+  font-weight: 1200;
+  padding-top: 30px;
+}
+
+@media (max-width: 60rem) {
+  .desctxt {
+    width: 90%;
+  }
+}
+.iconquidiv {
+  width: 60%;
+  margin: 0 auto;
+}
+
+.iconqui img {
+  width: 100%;
+}
+
+.iconqui {
+  width: 150px;
+  margin: 30px;
+}
+
+.iconqui:hover .nul {
+  display: flex;
+}
+.iconqui:hover .go {
+  display: none;
+}
+
+.nul {
+  display: none;
+}
+
+.quism {
+  margin-right: 20px;
+}
+
+/* portfolio  */
+#section1 {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.card-text {
+  text-align: center;
+}
+
+.card {
+  width: 48%;
+  height: 450px;
+  border-radius: none;
+  border: none;
+  text-decoration: none;
+}
+
+.card img {
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+.cardclic {
+  opacity: 100%;
+  width: 40% !important;
+  height: 40% !important;
+}
+
+.cardclic:hover {
+  opacity: 80%;
+  transition: opacity 0.5s;
+}
+
+@media (max-width: 40rem) {
+  .cardclic {
+    width: 90% !important;
+    height: 90% !important;
+  }
+}
+.cardsm {
+  width: 10rem;
+  height: 200px;
+  border-radius: none;
+  border: none;
+  text-decoration: none;
+  padding-bottom: 50px;
+}
+
+.porfoliotitle {
+  min-width: 99vw;
+  margin: 0 auto;
+  background-color: #1c0435;
+  height: 250px;
+  color: #ffffff;
+  font-family: "pokemonclassic", sans-serif;
+  margin-bottom: 100px;
+  padding-top: 150px;
+  padding-left: 7vw;
+}
+
+.carousel {
+  width: 100%;
+}
+
+@media (max-width: 40rem) {
+  .carousel {
+    width: 100%;
+  }
+}
+/* portfolio details */
+.details {
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 100px;
+}
+
+.detailstitle {
+  font-family: "pokemonclassic", sans-serif;
+  text-align: right;
+  color: #9f4073;
+  margin-bottom: 50px;
+}
+
+.detimg {
+  width: 70%;
+  margin: 0 auto;
+}
+
+.dettxt {
+  padding: 70px 0 30px 0;
+  width: 70%;
+  margin: 0 auto;
+}
+
+@media (max-width: 40rem) {
+  .dettxt {
+    width: 100%;
+  }
+  .detimg {
+    width: 100%;
+  }
+}
+.dettxt h2 {
+  margin-bottom: 40px;
+  color: #9f4073;
+}
+
+.backlink {
+  padding-top: 150px;
+}
+
+.backlink a {
+  color: #1c0435 !important;
+}
+
+.divdetmain {
+  width: 25rem;
+  height: 25rem;
+  border-radius: none;
+  border: none;
+}
+
+.detailsmain {
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+.video {
+  width: 70%;
+  margin: 0 auto;
+  justify-content: center;
+  display: flex;
+}
+
+@media (max-width: 40rem) {
+  .video {
+    width: 100%;
+  }
+}
+/* FOOTER */
+footer {
+  background-color: #403153;
+  margin-top: 100px;
+}
+
+.iconsm {
+  width: 60px;
+  margin: 10px;
+}
+
+.social {
+  width: 60vw;
+  margin: 0 auto;
+  padding-bottom: 60px;
+}
+
+.footerp {
+  padding-top: 40px;
+}
+
+.introport {
+  font-weight: 400;
+}
+
+.degrade {
+  position: absolute;
+  z-index: -100;
+  float: left;
+}/*# sourceMappingURL=style.css.map */
